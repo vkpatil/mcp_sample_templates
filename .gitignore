@@ -2,3 +2,37 @@
 __pycache__/
 *.pyc
 .env
+
+# Python
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+pip-wheel-metadata/
+
+# TypeScript / Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build outputs
+*.tsbuildinfo
+
+# Common output folders
+out/
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
